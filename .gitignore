@@ -30,3 +30,10 @@
 *.exe
 *.out
 *.app
+
+#VS code
+*.vscode/
+
+#Input and Output Files
+input.txt
+output.txt
