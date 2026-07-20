@@ -5,11 +5,10 @@ This folder contains my solutions for the **Basics** section of Striver's A2Z DS
 ## Problems Solved
 
 - [x] Sum of Two Numbers
-- [ ] Input / Output
-- [ ] Data Types
-- [ ] If Else Statements
-- [ ] Switch Statements
-- [ ] Arrays
-- [ ] Strings
-- [ ] Functions
-- [ ] Time Complexity
+- [x] Input / Output
+- [x] Data Types
+- [x] If Else Statements
+- [x] Switch Statements
+- [x] Arrays
+- [x] Strings
+- [x] Functions
